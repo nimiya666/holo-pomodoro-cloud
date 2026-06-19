@@ -1,0 +1,20 @@
+{
+  "name": "holo-pomodoro-cloud",
+  "version": "1.0.0",
+  "description": "ESP32 Pomodoro cloud dashboard with Supabase storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "esp32",
+    "pomodoro",
+    "dashboard",
+    "iot"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
